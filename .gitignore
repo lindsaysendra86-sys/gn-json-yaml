@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+node.json
+node.yaml
+output/
+outputs/
+private/
